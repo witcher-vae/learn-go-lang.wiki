@@ -1,0 +1,1 @@
+[Parallel programming in Go for performance with the Pargo library](https://www.youtube.com/watch?v=3fem24-ZQKE)
